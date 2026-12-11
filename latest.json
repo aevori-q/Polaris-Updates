@@ -1,7 +1,7 @@
 {
     "product": "Polaris Client",
-    "version": "2.10.0",
+    "version": "2.11.1",
     "channel": "stable",
-    "url": "https://github.com/aevori-q/Polaris-Updates/releases/download/v2.10.0/Polaris-Client-2.10.0.zip",
-    "sha256": "e7a4e42ba221651b08b02a3cf3f1150670d25077bb30ec40097fe4b2f4a738de"
+    "url": "https://github.com/aevori-q/Polaris-Updates/releases/download/v2.11.1/Polaris-Client-2.11.1.zip",
+    "sha256": "65fa014ac99eacdee54cb02739094afc866450a3774005eefe0d18cef1c22714"
 }
